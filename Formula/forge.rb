@@ -5,23 +5,23 @@
 class Forge < Formula
   desc "Comprehensive backend framework for Go with enterprise-grade features"
   homepage "https://github.com/xraph/forge"
-  version "1.15.2"
+  version "1.15.3"
   license "MIT"
 
   depends_on "go" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/xraph/forge/releases/download/v1.15.2/forge-1.15.2-darwin-x86_64.tar.gz"
-      sha256 "865e8fee1e21a26605772b58a8d22fa4d6c9a6ab26409576b1ef06b1cf2ac598"
+      url "https://github.com/xraph/forge/releases/download/v1.15.3/forge-1.15.3-darwin-x86_64.tar.gz"
+      sha256 "6775911adf430c840da5a13692ae854c76d9fb48e22e6ac1adcefc8062839807"
 
       define_method(:install) do
         bin.install "forge"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/xraph/forge/releases/download/v1.15.2/forge-1.15.2-darwin-arm64.tar.gz"
-      sha256 "8be60f1323e10981dfbed1fc28543f46cf84c21a0e5e4bca9479b67300bd7091"
+      url "https://github.com/xraph/forge/releases/download/v1.15.3/forge-1.15.3-darwin-arm64.tar.gz"
+      sha256 "432a2865cb6bd65db7bf8954bbf9ec8df6b003491a4c69f6553d8f7577ee9276"
 
       define_method(:install) do
         bin.install "forge"
@@ -31,15 +31,15 @@ class Forge < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xraph/forge/releases/download/v1.15.2/forge-1.15.2-linux-x86_64.tar.gz"
-      sha256 "7f97f7d80a85328af3de57e0dba9371ce2e07990239e07a77102a0811d56c8f1"
+      url "https://github.com/xraph/forge/releases/download/v1.15.3/forge-1.15.3-linux-x86_64.tar.gz"
+      sha256 "e6c3ab75744427e64346480f7b85f69d5bc364dab63d3140f01ea9109789ae1a"
       define_method(:install) do
         bin.install "forge"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xraph/forge/releases/download/v1.15.2/forge-1.15.2-linux-arm64.tar.gz"
-      sha256 "56ee301becb2bdf2d3575d89fc35893f6baf048a5cb718c6a5c1792b9f7e1f04"
+      url "https://github.com/xraph/forge/releases/download/v1.15.3/forge-1.15.3-linux-arm64.tar.gz"
+      sha256 "0a253af92ef8cce9180b1cb096c0e107ee2c421d5285c7da20a3feffa2216497"
       define_method(:install) do
         bin.install "forge"
       end
