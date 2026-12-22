@@ -1,25 +1,25 @@
 class OctopusCli < Formula
   desc "CLI for Octopus API Gateway"
   homepage "https://octopus.io"
-  version "0.6.3"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xraph/octopus/releases/download/v0.6.3/octopus-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "4f250759bea5db29da84f45b1f771e2735e465e92ae64497d74c90fea40b415b"
+      url "https://github.com/xraph/octopus/releases/download/v0.7.0/octopus-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "7f6329f1ec738cebaacfc97ddefee9255e1e5100abb054ba77b4e731ccbd0ff6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xraph/octopus/releases/download/v0.6.3/octopus-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "6e3220b313fa89e29765dfce5d2dbf9cffdf7a739db25e30bb667f90d8e6d8c2"
+      url "https://github.com/xraph/octopus/releases/download/v0.7.0/octopus-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "b5c24ad059c1503c293ab5f51aa3c19ce8c81d89bcf23921374ca3f5ec213f04"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xraph/octopus/releases/download/v0.6.3/octopus-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a4569e73ac98f916c14aef1e7a497e9451df5265d73e8eb083eaba1c8a0bf41d"
+      url "https://github.com/xraph/octopus/releases/download/v0.7.0/octopus-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ebddabd8b7d70fbcd04b267d19411374b7db21e0d837593880f77f08fac2f9b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xraph/octopus/releases/download/v0.6.3/octopus-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "90dc6085f3678b305f50e76d48c9a2c8cb8d4ff4a1277c458e78ce683af6e527"
+      url "https://github.com/xraph/octopus/releases/download/v0.7.0/octopus-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c6adc4fc61383c42ff9f2fd0077a4e97f861f62ecd841c34e301f4eae984f30d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
